@@ -1,0 +1,41 @@
+# Trading Bot — Python Dependencies
+# Install with: pip install -r requirements.txt
+# Make sure your virtual environment is activated first!
+
+# ── MT5 Connection ────────────────────────────────────────────
+MetaTrader5>=5.0.45        # MT5 Python API (Windows only)
+
+# ── Data & Analysis ───────────────────────────────────────────
+pandas>=2.0.0
+numpy>=1.24.0
+pandas-ta>=0.3.14b         # Technical indicators (no C compiler needed)
+yfinance>=0.2.28           # Backup data source
+
+# ── Machine Learning ──────────────────────────────────────────
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+lightgbm>=4.0.0
+joblib>=1.3.0              # Model saving/loading
+
+# ── NLP Sentiment ─────────────────────────────────────────────
+transformers>=4.35.0       # FinBERT model
+torch>=2.0.0               # Required by transformers (CPU version is fine)
+newsapi-python>=0.2.7      # News fetching
+
+# ── Dashboard ─────────────────────────────────────────────────
+streamlit>=1.28.0
+plotly>=5.17.0
+
+# ── Alerts ────────────────────────────────────────────────────
+python-telegram-bot>=20.0
+
+# ── Scheduling & Utilities ────────────────────────────────────
+apscheduler>=3.10.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+pytz>=2023.3
+
+# ── NOTE: MetaTrader5 library only works on Windows ───────────
+# If you are on Mac/Linux, the bot logic still works but
+# you need to run MT5 inside a Windows VM or use Wine.
+# Alternative: use OANDA API (change executor.py accordingly)
